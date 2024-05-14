@@ -8,7 +8,8 @@ Die API verwendet JWT (JSON Web Tokens) für die Authentifizierung und Autorisie
 
 ## Ressourcen
 
-- [Benutzerprofil-Routen](User_Profile_Routes.md): Enthält Endpunkte für Benutzerregistrierung, Anmeldung und Aktualisierung von Benutzerprofilen.
+- [User-Routes](User_Profile_Routes.md): Enthält Endpunkte für Benutzerregistrierung, Anmeldung und Aktualisierung von Benutzerprofilen.
+- [Profile-Routes](Profile_Routes.md): Enthält Endpunkte für Benutzerregistrierung, Anmeldung und Aktualisierung von Benutzerprofilen.
 - Weitere Ressourcen...
 
 Für detailliertere Informationen zu den verfügbaren Ressourcen und deren Nutzung siehe die entsprechenden Seiten.
