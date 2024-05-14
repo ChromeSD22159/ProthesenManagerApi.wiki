@@ -1,13 +1,12 @@
-Willkommen zur Dokumentation der API für [Projektname]. Diese API ermöglicht es Benutzern, [Beschreibung der API-Funktionen].
+Welcome to the ProsthesesManagerApi API documentation. This API allows users to [Description of API functions].
+## Authentication and authorization
 
-## Authentifizierung und Autorisierung
-
-Die API verwendet JWT (JSON Web Tokens) für die Authentifizierung und Autorisierung von Benutzern. Um geschützte Routen aufzurufen, muss der Benutzer ein gültiges JWT-Token im Authorization-Header des HTTP-Requests bereitstellen.
+The API uses JWT (JSON Web Tokens) to authenticate and authorize users. To invoke protected routes, the user must provide a valid JWT token in the Authorization header of the HTTP request.
 
 ## Ressourcen
 
-- [User-Routes](User_Profile_Routes.md): Enthält Endpunkte für Benutzerregistrierung, Anmeldung und Aktualisierung von Benutzerprofilen.
-- [Profile-Routes](Profile_Routes.md): Enthält Endpunkte für Benutzerregistrierung, Anmeldung und Aktualisierung von Benutzerprofilen.
-- Weitere Ressourcen...
+- [User-Routes](User_Profile_Routes.md): Includes endpoints for user registration, login, and user profile updates.
+- [Profile-Routes](Profile_Routes.md): Includes endpoints for user registration, login, and user profile updates.
+- More resources...
 
-Für detailliertere Informationen zu den verfügbaren Ressourcen und deren Nutzung siehe die entsprechenden Seiten.
+For more detailed information about the available resources and how to use them, see the relevant pages.
