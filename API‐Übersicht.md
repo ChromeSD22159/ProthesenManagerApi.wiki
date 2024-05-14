@@ -1,5 +1,3 @@
-# API-Übersicht
-
 Willkommen zur Dokumentation der API für [Projektname]. Diese API ermöglicht es Benutzern, [Beschreibung der API-Funktionen].
 
 ## Authentifizierung und Autorisierung
